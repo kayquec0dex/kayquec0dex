@@ -10,7 +10,7 @@ KayqueC0dex @github
 ```
 ```py
 
-Languages : Python
+Languages : Node.js
 Né segredo
 ```
 
